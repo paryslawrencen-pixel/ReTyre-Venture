@@ -73,6 +73,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // ── Other Role Toggle ──
+    const roleSelect = document.querySelector('select[name="role"]');
+    const otherContainer = document.getElementById('otherRoleContainer');
+    if (roleSelect && otherContainer) {
+        roleSelect.addEventListener('change', function() {
+            if (this.value === 'other') {
+                otherContainer.style.display = 'block';
+            } else {
+                otherContainer.style.display = 'none';
+            }
+        });
+    }
+
     // ── Interactive Pitch Deck ──
     const slides = document.querySelectorAll('.deck-slide');
     const prevBtn = document.getElementById('deckPrev');
